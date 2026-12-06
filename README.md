@@ -1,23 +1,27 @@
-# Student Management System – Python OOP
+# Student Management System (Python OOP)
 
-A menu-driven **Student Management System** developed using Python and Object-Oriented Programming (OOP) concepts.
-
-This project allows users to register students, display all registered students, search for students using their Student ID, and prevent duplicate student registrations.
+A menu-driven Student Management System developed using **Python and Object-Oriented Programming (OOP)**. This project allows users to manage student records, courses, and student-course registrations through a simple command-line interface.
 
 ## Features
 
-- **Register Student:** Add students with a unique Student ID and Name.
-- **Display Students:** View all registered students.
-- **Search Student:** Find a student using their Student ID.
-- **Duplicate Prevention:** Prevent duplicate Student IDs.
-- **Menu-Driven Interface:** Simple command-line interface.
-- **Input Handling:** Handles invalid menu inputs.
+### Student Management
+- Register new students.
+- Prevent duplicate student IDs.
+- View all registered students.
+- Search for a student using their ID.
+- View courses registered by a student.
 
-## Technologies Used
+### Course Management
+- Add new courses.
+- Prevent duplicate course IDs.
+- View all available courses.
+- Register courses to students.
+- Prevent a student from registering for the same course more than once.
 
-- Python 3
-- Object-Oriented Programming (OOP)
-- Command-Line Interface (CLI)
+### Input Validation
+- Handles invalid menu inputs.
+- Displays appropriate messages when students or courses are not found.
+- Provides a simple menu-driven interface.
 
 ## Project Structure
 
@@ -26,58 +30,81 @@ STUDENT-MANAGEMENT-SYSTEM-OOPS-PYTHON/
 │
 ├── Student.py
 ├── StudentManager.py
+│
+├── Course.py
+├── CourseManager.py
+│
 ├── application.py
 ├── main.py
 │
 └── README.md
 ```
 
-## File Description
+## Technologies Used
 
-| File | Description |
-|---|---|
-| `Student.py` | Defines the Student class and its attributes. |
-| `StudentManager.py` | Handles registration, searching, duplicate checking, and displaying students. |
-| `application.py` | Implements the menu-driven application. |
-| `main.py` | Entry point of the application. |
+- **Programming Language:** Python
+- **Concepts:** Object-Oriented Programming (OOP)
+- **Data Structures:** Python Lists
+- **Interface:** Command-Line Interface (CLI)
 
-## OOP Concepts Implemented
+## How to Run the Project
 
-1. **Classes and Objects:** Uses Student, StudentManager, and Application classes.
-2. **Encapsulation:** Groups related data and operations within classes.
-3. **Constructors:** Uses `__init__()` to initialize objects.
-4. **Methods:** Performs student management operations through methods.
-5. **Composition:** The Application class contains a StudentManager object.
-6. **String Representation:** Uses `__str__()` to display student details.
-
-## Installation and Execution
-
-### Prerequisites
-
-- Python 3.x
-- No external libraries required.
-
-### Step 1: Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/darshanpandurengan/STUDENT-MANAGEMENT-SYSTEM-OOPS-PYTHON.git
 ```
 
-### Step 2: Navigate to the Project Directory
+### 2. Navigate to the Project Directory
 
 ```bash
 cd STUDENT-MANAGEMENT-SYSTEM-OOPS-PYTHON
 ```
 
-### Step 3: Run the Application
+### 3. Run the Application
 
 ```bash
 python main.py
 ```
 
+No external Python packages are required.
+
+## Application Menu
+
+```text
+
+1. Register Student
+2. View All Students
+3. Search Student
+4. Register Course
+5. View All Courses
+6. Register a Course to Student
+7. View Student Registered Courses
+8. Exit
+
+Enter your choice:
+```
+
+## OOP Concepts Used
+
+This project demonstrates the following Object-Oriented Programming concepts:
+
+- **Classes and Objects:** Separate classes represent students, courses, and managers.
+- **Constructors:** Initialize objects with their required attributes.
+- **Encapsulation:** Organize related data and operations within classes.
+- **Methods:** Implement student and course management operations.
+- **Object Relationships:** Associate course objects with student objects.
+
+## Data Storage
+
+The current version stores student and course information in Python lists while the application is running.
+
+**Note:** Data is not permanently stored. Records are lost when the application is closed.
+
+
 ## Author
 
-**Darshan Pandurengan**
+**Darshan P**
 
 GitHub: [@darshanpandurengan](https://github.com/darshanpandurengan)
 
@@ -85,4 +112,4 @@ GitHub: [@darshanpandurengan](https://github.com/darshanpandurengan)
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star!
+If you find this project useful, consider giving the repository a ⭐ on GitHub!
